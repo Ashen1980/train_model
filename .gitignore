@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+*.rar
+*.zip
+*.7z
+
+*.csv
+*.joblib
+
+.DS_Store
+Thumbs.db
